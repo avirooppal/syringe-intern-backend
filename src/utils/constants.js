@@ -1,0 +1,11 @@
+const JOB_STATUS = {
+  PENDING: 'PENDING',
+  QUEUED: 'QUEUED',
+  PROCESSING: 'PROCESSING',
+  COMPLETED: 'COMPLETED',
+  FAILED: 'FAILED'
+};
+
+module.exports = {
+  JOB_STATUS
+};

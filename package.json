@@ -1,0 +1,19 @@
+{
+  "name": "syringe-intern-backend",
+  "version": "1.0.0",
+  "description": "Backend for syringe intern assignment",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "@upstash/qstash": "^2.11.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^4.19.2",
+    "mongoose": "^9.7.3"
+  },
+  "devDependencies": {
+    "ngrok": "^5.0.0-beta.2"
+  }
+}
